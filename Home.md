@@ -108,4 +108,4 @@ services:
 
 
 ## Website Link
-[Home Page](https://startup-aws-react-application.s3.amazonaws.com/Applications/index.html)
+[Home Page](http://52.6.178.247:4000/home)
