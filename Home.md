@@ -87,6 +87,13 @@ services:
    docker-compose down
    ```
 
+## Screenshots
+
+<img width="1441" alt="Screenshot 2024-10-08 at 2 48 48 AM" src="https://github.com/user-attachments/assets/c2169be1-b347-4eeb-ad2c-d67bdcd8580a">
+<img width="1441" alt="Screenshot 2024-10-08 at 2 48 56 AM" src="https://github.com/user-attachments/assets/edc01bff-3870-4f62-8652-d651186961fe">
+<img width="1441" alt="Screenshot 2024-10-08 at 2 49 03 AM" src="https://github.com/user-attachments/assets/40f5f564-20f1-4a7e-aa97-41525078f2e8">
+
+
 ## YouTube Resources
 
 - [Youtube Video - Group 10](https://youtu.be/7rfZ0aqj0xE)
